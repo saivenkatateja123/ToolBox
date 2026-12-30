@@ -1,0 +1,29 @@
+
+*Title* - QSoft·Utilities
+
+*Tech stack* - Python flask, jinja BS templates, SQLite3, git & github
+
+*Routes* -
+/register
+/login
+/logout
+/home
+/about
+/contact
+
+/dashboard
+/url_shortner
+/r/<code>
+/qr_generator
+/health
+
+------------------------------------------------------------------------------------
+*Project updates (version 2.0)*
+
+updated routes:
+        adding "/register" into your application
+
+new routes:
+/forgot_password
+/Sentance_Evalutor
+/Face_detection
